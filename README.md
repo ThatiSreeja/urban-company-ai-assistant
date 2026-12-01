@@ -67,5 +67,4 @@ The tools retrieve actual database information and prevent the AI from inventing
 ## 9. Project Status
 Planning and initial development.
 
-## 10. Author
-Developed as part of an AI application development project.
+
